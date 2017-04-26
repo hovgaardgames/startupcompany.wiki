@@ -10,6 +10,9 @@ Changes the mechanics of product feature. You now have to combine framework and 
 ### New icons for components and modules
 Beautiful new icons for both components and modules.
 
+### Added 2 new buildings
+You now start in a small office building and you're then able to upgrade to two new and bigger office buildings.
+
 ### Updated from Electron 1.4.3 to 1.6.2
 This will hopefully fix issue where game would crash at load
 
