@@ -22,3 +22,38 @@ A simple JSON file containing basic information about the mod. the image in `ima
     "imageUrl": "http://www.example.org/mod-thumbnail.jpg"
 }
 ```
+
+## start.js
+A Javascript containing the main logic for your mod. It is basically a Javascript module initialized using `require`. The game will fire different events on your mod allowing you to manipulate with the game at the right time. 
+
+Here is an example of the start.js file for our furniture mod:
+
+```javascript
+let _modPath;
+
+exports.initialize = (modPath) =>{
+    modPath = modPath;
+    Database.items.push(
+        {
+            id: 29,
+            name: "coffeetable",
+            imagePath: `${modPath}images/coffee-table1-{orientation}.png`,
+            price: 100,
+            bonus: 0.5,
+            width: 2,
+            height: 2,
+            tier: 1,
+            placementOffset: [
+                {top: -420, left: 100},
+                {top: -420, left: 100},
+                {top: -420, left: 100},
+                {top: -420, left: 100},
+            ]
+        }
+    );
+};
+
+exports.onLoadGame = settings => {};
+exports.onNewHour = settings => {};
+exports.onNewDay = settings => {};
+```
