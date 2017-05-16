@@ -65,3 +65,8 @@ Also notice how we have prepared 3 additional methods (`onLoadGame`, `onNewHour`
 
 ## Debugging and development
 You can use the build-in Chrome Developer Tools by pressing `F12` while the game is focused. You're allowed to discover methods and implementations but remember Copyright is still in place, even that you have access to the source code. This means you are **not** allowed to reuse, copy or redistribute any part of the source code of Startup Company.
+
+## Example
+A working example of a Startup Company mod can be downloaded here: 
+
+https://www.dropbox.com/s/o0jzpxg6iv9gzhy/furnituremod.zip?dl=1
