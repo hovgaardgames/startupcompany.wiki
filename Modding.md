@@ -1,3 +1,5 @@
+# Creating mods for Startup Company
+
 Creating mods for Startup Company is super easy.
 
 The game is done in Javascript and all mechanics are available for you to discover.
@@ -57,3 +59,9 @@ exports.onLoadGame = settings => {};
 exports.onNewHour = settings => {};
 exports.onNewDay = settings => {};
 ```
+In the above example you can see how we use `modPath` to access custom images located in our mod folder. You can do this with any kind of media formats. 
+
+Also notice how we have prepared 3 additional methods (`onLoadGame`, `onNewHour`, `onNewDay`) allowing you to manipulate with the savegame/settings object.
+
+## Debugging and development
+You can use the build-in Chrome Developer Tools by pressing `F12` while the game is focused. You're allowed to discover methods and implementations but remember Copyright is still in place, even that you have access to the source code. This means you are **not** allowed to reuse, copy or redistribute any part of the source code of Startup Company.
