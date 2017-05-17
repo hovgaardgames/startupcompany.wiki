@@ -34,7 +34,7 @@ Here is an example of the start.js file for our furniture mod:
 let _modPath;
 
 exports.initialize = (modPath) =>{
-    modPath = modPath;
+    _modPath = modPath;
     Database.items.push(
         {
             id: 29,
