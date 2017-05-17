@@ -69,4 +69,4 @@ You can use the build-in Chrome Developer Tools by pressing `F12` while the game
 ## Example
 A working example of a Startup Company mod can be downloaded here: 
 
-https://www.dropbox.com/s/o0jzpxg6iv9gzhy/furnituremod.zip?dl=1
+https://www.dropbox.com/s/fh6o128998up7bl/furnituremod.zip?dl=1
