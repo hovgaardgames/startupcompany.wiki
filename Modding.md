@@ -70,3 +70,12 @@ You can use the build-in Chrome Developer Tools by pressing `F12` while the game
 A working example of a Startup Company mod can be downloaded here: 
 
 https://www.dropbox.com/s/fh6o128998up7bl/furnituremod.zip?dl=1
+
+## Tips
+
+| Description   | Javascript    |
+| ------------- | ------------- |
+| Get current bank balance      | `GetRootScope().settings.balance` |
+| Send email      | `GetRootScope().sendMail(sender, title, body)` |
+| Send email      | `GetRootScope().sendMail(sender, title, body)` |
+| Add notification | `GetRootScope().addNotification(message, inGameHoursUntilAutoClose)` |
