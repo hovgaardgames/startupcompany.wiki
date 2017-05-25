@@ -77,5 +77,4 @@ https://www.dropbox.com/s/fh6o128998up7bl/furnituremod.zip?dl=1
 | ------------- | ------------- |
 | Get current bank balance      | `GetRootScope().settings.balance` |
 | Send email      | `GetRootScope().sendMail(sender, title, body)` |
-| Send email      | `GetRootScope().sendMail(sender, title, body)` |
 | Add notification | `GetRootScope().addNotification(message, inGameHoursUntilAutoClose)` |
