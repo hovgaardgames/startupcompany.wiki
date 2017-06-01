@@ -112,3 +112,12 @@ Components.push({
     }
 });
 ```
+#### Competitors
+Competitors are the companies that make offers when you bid on contracts. To add additional competitors, you do it like this:
+
+```javascript
+Database.competitors.push(
+    {name: 'New Competitor', competitiveness: 1.0 },
+)
+```
+`competitiveness` defines how low a price the competitor bids. The value should between 1.0 and 1.6.
