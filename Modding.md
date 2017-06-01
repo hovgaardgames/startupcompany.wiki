@@ -78,3 +78,19 @@ https://www.dropbox.com/s/fh6o128998up7bl/furnituremod.zip?dl=1
 | Get current bank balance      | `GetRootScope().settings.balance` |
 | Send email      | `GetRootScope().sendMail(sender, title, body)` |
 | Add notification | `GetRootScope().addNotification(message, inGameHoursUntilAutoClose)` |
+
+#### Components
+To add a new component, add the following code to you initialize method (in start.js):
+
+```javascript
+ComponentNames.MyNewComponent = 'MyNewComponent';
+
+Components.push({
+    name: ComponentNames.MyNewComponent,
+    employeeLevel: EmployeeLevels.Beginner,
+    icon: modPath + 'images/mynewcomponent.png',
+    employeeTypeName: EmployeeTypeNames.Developer,
+    type: ComponentTypes.Component,
+    produceHours: 2
+});
+```
