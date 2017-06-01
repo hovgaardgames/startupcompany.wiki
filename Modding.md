@@ -94,3 +94,20 @@ Components.push({
     produceHours: 2
 });
 ```
+Modules share the same array as component. To add a module you do it like this:
+
+```javascript
+ComponentNames.MyNewModule = 'MyNewModule';
+Components.push({
+    name: ComponentNames.MyNewModule,
+    employeeLevel: EmployeeLevels.Beginner,
+    icon: modPath + 'images/mynewmodule.png',
+    type: ComponentTypes.Module,
+    employeeTypeName: EmployeeTypeNames.Developer,
+    requirements: {
+        BlueprintComponent: 1,
+        WireframeComponent: 2,
+        GraphicsComponent: 1
+    }
+});
+```
