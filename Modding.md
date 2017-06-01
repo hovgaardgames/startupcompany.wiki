@@ -120,4 +120,4 @@ Database.competitors.push(
     {name: 'New Competitor', competitiveness: 1.0 },
 )
 ```
-`competitiveness` defines how low a price the competitor bids. The value should between 1.0 and 1.6.
+`competitiveness` defines how low a price the competitor bids. The value should between 1.0 and 1.6. The lower the value the lower the price per hour.
