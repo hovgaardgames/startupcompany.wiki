@@ -121,3 +121,62 @@ Database.competitors.push(
 )
 ```
 `competitiveness` defines how low a price the competitor bids. The value should between 1.0 and 1.6. The lower the value the lower the price per hour.
+
+#### Languages
+To add new languages to the game, you simply have to provide a json file containing all the translations. You can find the original English translation file, by enabling Developer Mode, click Sources, find en.json and simply copy the content to your local json file.
+
+To add the language to the game, add the following line to your `initialize` method:
+```javascript
+    Database.languages.push({ name: 'Danish', key: 'da', path: _modPath + 'da.json' });
+```
+
+#### Custom Dialogs and Menu Items
+If you want to make your own dialog, you can do this by providing a controller method, a view and information about the menu item you need.
+
+In Startup Company dialogs are called views. Each view has it's own HTML file. The game is using AngularJS (1) to compile the HTML, so you can use any functionality available in Angular.
+
+Views are defined in the `exports.view` array like this (inside your start.js file):
+```javascript
+exports.views = [
+    {
+        name: 'mymod',
+        viewPath: _modPath + 'view.html',
+        controller: function ($rootScope) {
+            this.name = 'Jonas';
+        }
+    }
+]
+```
+
+My view.html looks like this:
+```html
+<h1>
+    <i class="fa fa-cubes"></i>
+    Hello from your future mod!
+    <i class="fa fa-times pull-right close-button" close-all-ui></i>
+</h1>
+
+<div class="padding"><h4>Hello {{mymodCtrl.name}}. Nice to meet you.</h4></div>
+```
+
+Last, you need to add a new icon to the menu in the bottom of the game. You do this my adding the following line to your ?
+`initialize` method:
+```javascript
+Modding.setMenuItem({
+    name: 'modtest',
+    tooltip: "My Mod",
+    tooltipPosition: 'right',
+    faIcon: 'fa-cubes',
+    badgeCount: 0,
+});
+```
+**Properties:**
+
+| Property | Description |
+| ------------- | ------------- |
+| name | The `name` property has to be equal to the name of your view. |
+| tooltip | The tooltip shown when hovering the icon |
+| tooltipPosition | The direction of the shown tooltip |
+| faIcon | The icon to be used, for example "fa-cubes". See icons here: http://fontawesome.io/icons/ |
+| badgeCount| Sets a number shown as a badge next to the icon |
+
