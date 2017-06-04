@@ -180,3 +180,7 @@ Modding.setMenuItem({
 | faIcon | The icon to be used, for example "fa-cubes". See icons here: http://fontawesome.io/icons/ |
 | badgeCount| Sets a number shown as a badge next to the icon |
 
+To update the badge count of a menuItem you can do it like this:
+```javascript
+Modding.setMenuItemBadgeCount('mymod', 5);
+```
