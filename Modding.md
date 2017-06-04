@@ -163,7 +163,7 @@ Last, you need to add a new icon to the menu in the bottom of the game. You do t
 `initialize` method:
 ```javascript
 Modding.setMenuItem({
-    name: 'modtest',
+    name: 'mymod',
     tooltip: "My Mod",
     tooltipPosition: 'right',
     faIcon: 'fa-cubes',
