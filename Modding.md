@@ -159,8 +159,7 @@ My view.html looks like this:
 <div class="padding"><h4>Hello {{mymodCtrl.name}}. Nice to meet you.</h4></div>
 ```
 
-Last, you need to add a new icon to the menu in the bottom of the game. You do this my adding the following line to your ?
-`initialize` method:
+Last, you need to add a new icon to the menu in the bottom of the game. You do this my adding the following line to your `initialize` method:
 ```javascript
 Modding.setMenuItem({
     name: 'mymod',
