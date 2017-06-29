@@ -135,7 +135,7 @@ If you want to make your own dialog, you can do this by providing a controller m
 
 In Startup Company dialogs are called views. Each view has it's own HTML file. The game is using AngularJS (1) to compile the HTML, so you can use any functionality available in Angular.
 
-Views are defined in the `exports.view` array like this (inside your start.js file):
+Views are defined in the `exports.view` array like this (inside your start.js's initialize method):
 ```javascript
 exports.views = [
     {
