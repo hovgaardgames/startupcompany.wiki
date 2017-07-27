@@ -79,26 +79,26 @@ https://www.dropbox.com/s/fh6o128998up7bl/furnituremod.zip?dl=1
 | Send email      | `GetRootScope().sendMail(sender, title, body)` |
 | Add notification | `GetRootScope().addNotification(message, inGameHoursUntilAutoClose)` |
 
-#### Libaries
+#### Libraries
 
-Included Libaries:
+Included Libraries:
 
-| Libary | Access | Documentation |
+| Library | Access | Documentation |
 |--------|--------|---------------|
 | Lodash | `_.someFunction();` |[Documentation](https://lodash.com/docs/4.17.4)|
 | jQuery | `$.someFunction();` |[Documentation](https://api.jquery.com/)|
 
 #### Persistent Data
 
-You are able to store data in the users savegame. You can add your own object to the Settings, which can contain everything you could imagine.
+You are able to store data in the user's savegame. You can add your own object to the `settings` object, which can contain everything you can imagine.
 ```javascript
 GetRootScope().settings.furnitureMod = {
-    prefferedColor: 'red', 
+    preferredColor: 'red', 
     usedChairs = [...]
 }
 ```
 
-**Hint:** Please make sure, that `furnitureMod` equals your name, which you specified in your `mod.json`. Otherwise the game could crash or your settings could be modified by another mod.
+**Hint:** Please make sure, that `furnitureMod` equals the name you specified in your `mod.json`. Otherwise the game could crash or your settings could be modified by another mod.
 
 #### Components
 To add a new component, add the following code to you initialize method (in start.js):
