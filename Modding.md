@@ -1,19 +1,31 @@
 # Creating mods for Startup Company
 
 Creating mods for Startup Company is super easy.
-
 The game is done in Javascript and all mechanics are available for you to discover.
 
-Mods are installed in the Startup Company folder on your machine (Documents/Startup Company). If you haven't installed any mods you have to create a `mods` folder in the root of the Startup Company folder.
+### Install Mods
 
-Each mod must reside in it's own folder.
+If the path does not exist, you have to create the `mods` folder manually. 
+Your mod needs to be placed in an subdirectory of `mods`, e.g. `mods/furnituremod`.
+
+| OS | Path |
+| -- | ---- |
+| OS X | `~/Library/Application Support/Startup Company/SaveData/mods` |
+| Windows | `C:\Users\YourUserName\Saved Games\Startup Company\mods` |
+| Linux | Unknown |
+
+##### Hints
+* `~/` is an unix shortcut for your home directory.
+* Make sure, your Finder does not hide the `~/Libary` folder. [Click here](http://osxdaily.com/2016/12/12/show-user-library-folder-macos-sierra/) to learn more.
+
+#### File Structure
 
 The file structure should looks like this:
 
 * `mod.json` Metadata describing the mod
 * `start.js` The main Javascript file containing the actual mod
 
-## mod.json
+#### mod.json
 A simple JSON file containing basic information about the mod. the image in `imageUrl` will be scaled down to max-width 70 pixels.
 
 ```json
@@ -25,7 +37,7 @@ A simple JSON file containing basic information about the mod. the image in `ima
 }
 ```
 
-## start.js
+#### start.js
 A Javascript containing the main logic for your mod. It is basically a Javascript module initialized using `require`. The game will fire different events on your mod allowing you to manipulate with the game at the right time. 
 
 Here is an example of the start.js file for our furniture mod:
