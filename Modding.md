@@ -30,10 +30,9 @@ A simple JSON file containing basic information about the mod. the image in `ima
 
 ```json
 {
-    "name": "furnituremod",
-    "displayName": "Furniture Mod 1.2",
-    "description": "Adds additional furniture to Startup Company",
-    "imageUrl": "http://www.example.org/mod-thumbnail.jpg"
+    "name": "Furniture Mod",
+    "author": "Jonas Hovgaard",
+    "description": "Adds additional furniture to Startup Company"
 }
 ```
 
