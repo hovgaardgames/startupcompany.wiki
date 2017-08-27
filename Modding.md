@@ -10,8 +10,8 @@ Your mod needs to be placed in an subdirectory of `mods`, e.g. `mods/furnituremo
 
 | OS | Path |
 | -- | ---- |
-| OS X | `~/Library/Application Support/Startup Company/SaveData/mods` |
 | Windows | `%USERPROFILE%\Saved Games\Startup Company\mods` |
+| OS X | `~/Library/Application Support/Startup Company/SaveData/mods` |
 | Linux | `~/.StartupCompany/mods` |
 
 ##### Hints
