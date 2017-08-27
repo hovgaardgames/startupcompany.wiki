@@ -69,10 +69,11 @@ exports.initialize = (modPath) =>{
 exports.onLoadGame = settings => {};
 exports.onNewHour = settings => {};
 exports.onNewDay = settings => {};
+exports.onUnsubscribe = done => {};
 ```
 In the above example you can see how we use `modPath` to access custom images located in our mod folder. You can do this with any kind of media formats. 
 
-Also notice how we have prepared 3 additional methods (`onLoadGame`, `onNewHour`, `onNewDay`) allowing you to manipulate with the savegame/settings object.
+Also notice how we have prepared 3 additional methods (`onLoadGame`, `onNewHour`, `onNewDay`, `onUnsubscribe`) allowing you to manipulate with the savegame/settings object.
 
 ## Debugging and development
 You can use the build-in Chrome Developer Tools by pressing `F12` while the game is focused. You're allowed to discover methods and implementations but remember Copyright is still in place, even that you have access to the source code. This means you are **not** allowed to reuse, copy or redistribute any part of the source code of Startup Company.
@@ -214,4 +215,28 @@ Modding.setMenuItem({
 To update the badge count of a menuItem you can do it like this:
 ```javascript
 Modding.setMenuItemBadgeCount('mymod', 5);
+```
+
+#### Cleaning up
+If you're manipulating with internal objects or arrays it's important to test if player's savegames are still working after unsubscribing. To clean up, we can use the `onUnsubscribe` event. The method only returns a `done` method, that you have to call when you're done cleaning up.
+
+Here is an example of how you clean up all savegames:
+```javascript
+exports.onUnsubscribe = done => {
+    //Restores everything to prepare for unsubscription from Steam Workshop
+    const re = /^sg_.*json$/;
+    Remote.app.getAllFiles(files => {
+
+        const savegames = files.filter(file => re.test(file));
+
+        savegames.forEach((file, index) => Helpers.LoadSettings(file, settings => {
+            //TODO: Clean up settings object
+            Remote.app.saveFile(file, JSON.stringify(settings));
+            
+            if (index === savegames.length - 1) {
+                done();
+            }
+        }));
+    });
+}
 ```
