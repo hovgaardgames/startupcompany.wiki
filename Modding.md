@@ -81,7 +81,7 @@ You can use the build-in Chrome Developer Tools by adding the `--dev` launch opt
 ## Example
 A working example of a Startup Company mod can be downloaded here: 
 
-https://www.dropbox.com/s/fh6o128998up7bl/furnituremod.zip?dl=1
+https://github.com/hovgaardgames/startupcompany/raw/master/furnituremod.zip
 
 ## Tips
 
