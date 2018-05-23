@@ -6,13 +6,13 @@ The game is done in Javascript and all mechanics are available for you to discov
 ### Install Mods
 
 If the path does not exist, you have to create the `mods` folder manually. 
-Your mod needs to be placed in an subdirectory of `mods`, e.g. `mods/furnituremod`.
+Your mod needs to be placed in an subdirectory of `mods`, e.g. `mods/furnituremod`. **Make sure to select the beta folder that matches your current version.**
 
 | OS | Path |
 | -- | ---- |
-| Windows | `%USERPROFILE%\Saved Games\Startup Company\mods` |
-| OS X | `~/Library/Application Support/Startup Company/SaveData/mods` |
-| Linux | `~/.StartupCompany/mods` |
+| Windows | `%USERPROFILE%\Saved Games\Startup Company\beta15\mods` |
+| OS X | `~/Library/Application Support/Startup Company/SaveData/beta15/mods` |
+| Linux | `~/.StartupCompany/beta15/mods` |
 
 ##### Hints
 * `~/` is an unix shortcut for your home directory.
