@@ -10,9 +10,9 @@ Your mod needs to be placed in an subdirectory of `mods`, e.g. `mods/furnituremo
 
 | OS | Path |
 | -- | ---- |
-| Windows | `%USERPROFILE%\Saved Games\Startup Company\beta16\mods` |
-| OS X | `~/Library/Application Support/Startup Company/SaveData/beta16/mods` |
-| Linux | `~/.StartupCompany/beta16/mods` |
+| Windows | `%USERPROFILE%\Saved Games\Startup Company\beta17\mods` |
+| OS X | `~/Library/Application Support/Startup Company/SaveData/beta17/mods` |
+| Linux | `~/.StartupCompany/beta17/mods` |
 
 ##### Hints
 * `~/` is an unix shortcut for your home directory.
