@@ -1,1 +1,1 @@
-© Copyright 2017 - Hovgaard Games
+© Copyright 2019 - Hovgaard Games
