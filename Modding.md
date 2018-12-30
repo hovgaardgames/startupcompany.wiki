@@ -246,7 +246,7 @@ Startup Company is doing a lot of it's logic in a background worker. This is don
 If you're manipulating with game objects like RackDevices, Servers, ProductTypes, Competitors, EmployeeTypes etc, you'll have to update the background worker too.
 
 Here's an example of adding a custom product type:
-```json
+```javascript
 exports.onBackgroundWorkerStart = () => {
   ProductTypeNames.MyNewProductType = 'MyNewProductType';
   ProductTypes.push({
