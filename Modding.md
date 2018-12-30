@@ -240,3 +240,26 @@ exports.onUnsubscribe = done => {
     });
 }
 ```
+#### Accessing the background worker
+Startup Company is doing a lot of it's logic in a background worker. This is done to decrease UI lag.
+
+If you're manipulating with game objects like RackDevices, Servers, ProductTypes, Competitors, EmployeeTypes etc, you'll have to update the background worker too.
+
+Here's an example of adding a custom product type:
+```
+exports.onBackgroundWorkerStart = () => {
+  ProductTypeNames.MyNewProductType = 'MyNewProductType';
+  ProductTypes.push({
+        name: ProductTypeNames.MyNewProductType,
+        incomePerUserPerDay: 0.06,
+        faIcon: 'fa-share-square-o',
+        features: [
+            FeatureNames.LandingPage,
+            FeatureNames.CommentFunctionality
+        ],
+        audienceMatches: [
+            MarketingInterests.Travel
+        ]
+    });
+}
+```
