@@ -247,10 +247,10 @@ If you're manipulating with game objects like RackDevices, Servers, ProductTypes
 
 Here's an example of adding a custom product type:
 ```javascript
-exports.onBackgroundWorkerStart = () => {
-  ProductTypeNames.MyNewProductType = 'MyNewProductType';
-  ProductTypes.push({
-        name: ProductTypeNames.MyNewProductType,
+
+let newProductTypeName = MyNewProductType;
+let newProductType = {
+        name: newProductTypeName,
         incomePerUserPerDay: 0.06,
         faIcon: 'fa-share-square-o',
         features: [
@@ -260,6 +260,17 @@ exports.onBackgroundWorkerStart = () => {
         audienceMatches: [
             MarketingInterests.Travel
         ]
-    });
+    };
+
+exports.initialize = (modPath) => {
+  // Setup new product type in renderer.
+  ProductTypeNames[newProductTypeName] = newProductTypeName;
+  ProductTypes.push(newProductType);
+}
+
+exports.onBackgroundWorkerStart = () => {
+  // Setup new product type in background worker.
+  ProductTypeNames[newProductTypeName] = newProductTypeName;
+  ProductTypes.push(newProductType);
 }
 ```
