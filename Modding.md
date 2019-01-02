@@ -249,9 +249,10 @@ Here's an example of adding a custom product type:
 ```javascript
 
 exports.initialize = (modPath) => {
-let newProductTypeName = MyNewProductType;
-let newProductType = {
-        name: newProductTypeName,
+  // Setup new product type in background worker.
+  ProductTypeNames['MyNewProductType'] = 'MyNewProductType';
+  ProductTypes.push({
+        name: ProductTypeNames.MyNewProductType,
         incomePerUserPerDay: 0.06,
         faIcon: 'fa-share-square-o',
         features: [
@@ -261,17 +262,14 @@ let newProductType = {
         audienceMatches: [
             MarketingInterests.Travel
         ]
-    };
-
-  // Setup new product type in renderer.
-  ProductTypeNames[newProductTypeName] = newProductTypeName;
-  ProductTypes.push(newProductType);
+    });
 }
 
 exports.onBackgroundWorkerStart = () => {
-let newProductTypeName = MyNewProductType;
-let newProductType = {
-        name: newProductTypeName,
+  // Setup new product type in background worker.
+  ProductTypeNames['MyNewProductType'] = 'MyNewProductType';
+  ProductTypes.push({
+        name: ProductTypeNames.MyNewProductType,
         incomePerUserPerDay: 0.06,
         faIcon: 'fa-share-square-o',
         features: [
@@ -281,10 +279,6 @@ let newProductType = {
         audienceMatches: [
             MarketingInterests.Travel
         ]
-    };
-
-  // Setup new product type in background worker.
-  ProductTypeNames[newProductTypeName] = newProductTypeName;
-  ProductTypes.push(newProductType);
+    });
 }
 ```
