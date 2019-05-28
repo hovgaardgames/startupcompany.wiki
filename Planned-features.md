@@ -1,0 +1,1 @@
+- [ ] Add cancel event to `$rootScope.confirm` 
