@@ -120,9 +120,9 @@ ComponentNames.MyNewComponent = 'MyNewComponent';
 
 Components.push({
     name: ComponentNames.MyNewComponent,
-    employeeLevel: EmployeeLevels.Beginner,
+    employeeLevel: Enums.EmployeeLevels.Beginner,
     icon: modPath + 'images/mynewcomponent.png',
-    employeeTypeName: EmployeeTypeNames.Developer,
+    employeeTypeName: Enums.EmployeeTypeNames.Developer,
     type: ComponentTypes.Component,
     produceHours: 2
 });
@@ -134,10 +134,10 @@ ComponentNames.MyNewModule = 'MyNewModule';
 
 Components.push({
     name: ComponentNames.MyNewModule,
-    employeeLevel: EmployeeLevels.Beginner,
+    employeeLevel: Enums.EmployeeLevels.Beginner,
     icon: modPath + 'images/mynewmodule.png',
     type: ComponentTypes.Module,
-    employeeTypeName: EmployeeTypeNames.Developer,
+    employeeTypeName: Enums.EmployeeTypeNames.Developer,
     requirements: {
         BlueprintComponent: 1,
         WireframeComponent: 2,
