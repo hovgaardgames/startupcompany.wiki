@@ -163,6 +163,12 @@ To add the language to the game, add the following line to your `initialize` met
     Database.languages.push({ name: 'Danish', key: 'da', path: _modPath + 'da.json' });
 ```
 
+To add single translations, you can use the function
+```javascript
+Modding.addTranslation(key, { en: 'english value' , de: 'german value'});
+```
+The abbreviations of the languages are according to the ISO 639-1 standard.
+
 #### Custom Dialogs and Menu Items
 If you want to make your own dialog, you can do this by providing a controller method, a view and information about the menu item you need.
 
