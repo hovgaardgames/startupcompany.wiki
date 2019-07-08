@@ -271,7 +271,7 @@ exports.initialize = (modPath) => {
     });
 }
 
-exports.onBackgroundWorkerStart = () => {
+exports.onBackgroundWorkerStart = (modPath) => {
   // Setup new product type in background worker.
   ProductTypeNames['MyNewProductType'] = 'MyNewProductType';
   ProductTypes.push({
