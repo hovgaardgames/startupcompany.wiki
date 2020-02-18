@@ -4,13 +4,13 @@ For our mod, we can use the following methods on differents steps.
 
 | Name |
 |--------|
-| [exports.initialize](https://github.com/hovgaardgames/startupcompany/wiki/Exports%20methods#initialize) |
-| [exports.onBackgroundWorkerStart](https://github.com/hovgaardgames/startupcompany/wiki/Exports%20methods#onBackgroundWorkerStart) |
-| [exports.onLoadGame](https://github.com/hovgaardgames/startupcompany/wiki/Exports%20methods#onLoadGame) |
-| [exports.onNewDay](https://github.com/hovgaardgames/startupcompany/wiki/Exports%20methods#onNewDay) |
-| [exports.onNewHour](https://github.com/hovgaardgames/startupcompany/wiki/Exports%20methods#onNewHour) |
-| [exports.onUnsubscribe](https://github.com/hovgaardgames/startupcompany/wiki/Exports%20methods#onUnsubscribe) |
-| [exports.view](https://github.com/hovgaardgames/startupcompany/wiki/Exports%20methods#view) |
+| [exports.initialize](https://github.com/hovgaardgames/startupcompany/wiki/Exports-methods#initialize) |
+| [exports.onBackgroundWorkerStart](https://github.com/hovgaardgames/startupcompany/wiki/Exports-methods#onBackgroundWorkerStart) |
+| [exports.onLoadGame](https://github.com/hovgaardgames/startupcompany/wiki/Exports-methods#onLoadGame) |
+| [exports.onNewDay](https://github.com/hovgaardgames/startupcompany/wiki/Exports-methods#onNewDay) |
+| [exports.onNewHour](https://github.com/hovgaardgames/startupcompany/wiki/Exports-methods#onNewHour) |
+| [exports.onUnsubscribe](https://github.com/hovgaardgames/startupcompany/wiki/Exports-methods#onUnsubscribe) |
+| [exports.view](https://github.com/hovgaardgames/startupcompany/wiki/Exports-methods#view) |
 
 
 #### initialize
@@ -149,4 +149,4 @@ exports.initialize = modPath => {
 };
 ```
 
-Don't forget to [add a menu item](https://github.com/hovgaardgames/startupcompany/wiki/Menu%20Items%20and%20Views#add-a-menu-item) linked with this view, otherwise your view will not be called at anytime.
+Don't forget to [add a menu item](https://github.com/hovgaardgames/startupcompany/wiki/Menu-Items-and-Views#add-a-menu-item) linked with this view, otherwise your view will not be called at anytime.
