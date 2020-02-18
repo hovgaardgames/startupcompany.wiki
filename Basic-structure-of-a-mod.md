@@ -60,4 +60,4 @@ exports.onUnsubscribe = done => {};
 ```
 In the above example you can see how we use `modPath` to access custom images located in our mod folder. You can do this with any kind of media formats. 
 
-Also notice how we have prepared additional methods (`onLoadGame`, `onNewHour`, `onNewDay`, `onUnsubscribe`) allowing you to manipulate the savegame, settings objects and more. [Learn more about these methods](https://github.com/hovgaardgames/startupcompany/wiki/Exports%20methods).
+Also notice how we have prepared additional methods (`onLoadGame`, `onNewHour`, `onNewDay`, `onUnsubscribe`) allowing you to manipulate the savegame, settings objects and more. [Learn more about these methods](https://github.com/hovgaardgames/startupcompany/wiki/Exports-methods).
