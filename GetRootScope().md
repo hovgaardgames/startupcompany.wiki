@@ -7,5 +7,5 @@ Check what you can access by typing `GetRootScope()` in the console or follow th
 
 ### Inside GetRootScope()
 Learn more about what you can access inside GetRootScope() :
-- [ ] [GetRootScope() methods](https://github.com/hovgaardgames/startupcompany/wiki/GetRootScope()%20methods)
-- [ ] [GetRootScope() properties](https://github.com/hovgaardgames/startupcompany/wiki/GetRootScope()%20properties)
+- [ ] [GetRootScope() methods](https://github.com/hovgaardgames/startupcompany/wiki/GetRootScope()-methods)
+- [ ] [GetRootScope() properties](https://github.com/hovgaardgames/startupcompany/wiki/GetRootScope()-properties)
