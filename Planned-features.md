@@ -1,7 +1,0 @@
-- [ ] Add cancel event to `$rootScope.confirm` 
-- [ ] Add an Employee Manager API. Preferably done via an object that accepts an employee and then has the following capabilities
-  - [ ] Fire employee
-  - [ ] Get/Set Manager (null = no manager?)
-  - [ ] Get Stats / Performance / Schedule
-  - [ ] Pay bonus
-  - [ ] Send Home (duration)
