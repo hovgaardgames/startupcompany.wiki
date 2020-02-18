@@ -4,7 +4,7 @@ Some of methods needs parameters, check which by typing in the console the metho
 
 | Method | Description |
 |--------|----------------|
-| addNotification | **Deprecated**, replaced by [Helpers.ShowNotification](https://github.com/hovgaardgames/startupcompany/wiki/Helpers%20methods) |
+| addNotification | **Deprecated**, replaced by [Helpers.ShowNotification](https://github.com/hovgaardgames/startupcompany/wiki/Helpers-methods) |
 | addTransaction | Adds a transaction (can be positive or negative amount) |
 | closeAllUi | Closes all views opened |
 | confirm | Displays a confirm dialog |
@@ -16,7 +16,7 @@ Some of methods needs parameters, check which by typing in the console the metho
 | safeBuy | Allows you to withdraw amount |
 | saveGame | Triggers the autosave process |
 | saveOptions | Triggers the options save process |
-| sendMail | **Deprecated**, replaced by [Helpers.ShowNotification](https://github.com/hovgaardgames/startupcompany/wiki/Helpers%20methods) |
+| sendMail | **Deprecated**, replaced by [Helpers.ShowNotification](https://github.com/hovgaardgames/startupcompany/wiki/Helpers-methods) |
 | setActiveView | - |
 | setController | - |
 | setRack | - |
