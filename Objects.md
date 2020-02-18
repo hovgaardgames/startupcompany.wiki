@@ -13,7 +13,7 @@ To access to objects listed below, simply call it by his name (e.g. `Components`
 | Database | Contains benefits, bonuses, items and more. | - |
 | EmployeeTypes | Contains all employee's types | - |
 | Events | Contains all events that can be triggered | - |
-| [Helpers](https://github.com/hovgaardgames/startupcompany/wiki/Helpers%20methods) | - | - |
+| [Helpers](https://github.com/hovgaardgames/startupcompany/wiki/Helpers-methods) | - | - |
 | Language | Contains translations of the current language | [Example](https://github.com/hovgaardgames/startupcompany/wiki/Objects#languages) |
 | Modding | Contains methods for mods | - |
 | Remote | - | - |
