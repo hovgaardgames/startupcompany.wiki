@@ -7,16 +7,30 @@ To access to objects listed below, simply call it by his name (e.g. `Components`
 ### Global
 | Name | Description | Example |
 |--------|----------------|--------|
+| Benefits | Contains all benefits | - |
+| Buildings | Contains all buildings | - |
 | CompetitorProducts | Contains all competitors' products | - |
 | Components | Contains all components and modules | [Example](https://github.com/hovgaardgames/startupcompany/wiki/Objects#components) |
 | Configuration | Contains game's configurations | - |
 | Database | Contains benefits, bonuses, items and more. | - |
+| Emotions | Contains emotions of employees | - |
 | EmployeeTypes | Contains all employee's types | - |
 | Events | Contains all events that can be triggered | - |
+| Features | Contains all features | - |
+| Frameworks | Contains all frameworks | - |
 | [Helpers](https://github.com/hovgaardgames/startupcompany/wiki/Helpers-methods) | - | - |
+| HelpTopics | Contains all help topics | - |
+| InvestmentProjects | Contains all investment projects | - |
+| Investors | Contains all investors | - |
+| items | Contains all items | - |
 | Language | Contains translations of the current language | [Example](https://github.com/hovgaardgames/startupcompany/wiki/Objects#languages) |
+| Loans | Contains all loans | - |
+| MarketingPackages | Contains all marketing ads | - |
 | Modding | Contains methods for mods | - |
+| RackDevices | Contains all rack devices for servers | - |
 | Remote | - | - |
+| ResearchItems | Contains all research items | - |
+| Servers | Contains all virtual servers | - |
 | Sounds | Contains sounds of the game | [Example](https://github.com/hovgaardgames/startupcompany/wiki/Objects#sounds) |
 
 ### Names
@@ -46,7 +60,9 @@ To access to objects listed below, simply call it by his name (e.g. `Components`
 | GameEvents |
 | HelpTopicNames |
 | InvestmentProjectNames |
+| ItemCategories |
 | ItemNames |
+| MarketingInterests |
 | MarketingPackageNames |
 | NotificationTypes |
 | PriceRanges |
@@ -55,6 +71,7 @@ To access to objects listed below, simply call it by his name (e.g. `Components`
 | ProductTypeNames |
 | RackDeviceNames |
 | RackDeviceState |
+| ResearchCategories |
 | ResearchItemNames |
 | ServerNames |
 | TaskStates |
