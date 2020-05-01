@@ -9,7 +9,7 @@ GetRootScope().$watch('$root.view', (view) => {
                     setTimeout(() => { // Allow for angular to render
                         const featuresScope = angular.element('product-features *').scope();
                         featuresScope.$watch('featuresCtrl.selectedFeature', function (feature) {
-                            console.log('The selected feature was changed, meaning we're inside the upgrade view.');
+                            console.log("The selected feature was changed, meaning we're inside the upgrade view.");
                         });
                     }, 50)
                 }
