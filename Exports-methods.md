@@ -10,7 +10,7 @@ For our mod, we can use the following methods on differents steps.
 | [exports.onNewDay](https://github.com/hovgaardgames/startupcompany/wiki/Exports-methods#onNewDay) |
 | [exports.onNewHour](https://github.com/hovgaardgames/startupcompany/wiki/Exports-methods#onNewHour) |
 | [exports.onUnsubscribe](https://github.com/hovgaardgames/startupcompany/wiki/Exports-methods#onUnsubscribe) |
-| [exports.view](https://github.com/hovgaardgames/startupcompany/wiki/Exports-methods#view) |
+| [exports.views](https://github.com/hovgaardgames/startupcompany/wiki/Exports-methods#views) |
 
 
 #### initialize
@@ -129,8 +129,8 @@ exports.onUnsubscribe = done => {
 ```
 
 
-#### view
-`exports.view` view isn't a method. It allows you to create a view and his logic.
+#### views
+`exports.views` isn't a method. It allows you to create a view and his logic.
 
 ```javascript
 let _modPath;
