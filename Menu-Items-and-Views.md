@@ -26,9 +26,9 @@ exports.initialize = modPath => {
 | name | The `name` property has to be equal to the name of your view |
 | tooltip | The tooltip shown when hovering the icon |
 | tooltipPosition | The direction of the shown tooltip |
-| faIcon | The icon to be used, for example "fa-cubes". See icons *[here](https://fontawesome.com/v4.7.0/icons/) |
+| faIcon | The icon to be used, for example "fa-cubes". See icons *[here](https://fontawesome.com/icons) |
 | badgeCount| Sets a number shown as a badge next to the icon |
-* Font Awesome icons for Startup Company are from version 4. The link above goes to their old version 4 library.
+* Font Awesome icons for Startup Company are from version 4, but version 5 icons (found at the link above) work too.
 
 ### Create your view
 In Startup Company dialogs are called views. Each view has his own HTML file. The game is using AngularJS (1) to compile the HTML, so you can use any functionality available in AngularJS (1).
